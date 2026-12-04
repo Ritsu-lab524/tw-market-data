@@ -1,0 +1,75 @@
+{
+ "generated_at": "2026-12-04T19:00+08:00",
+ "items": {
+  "那斯達克": {
+   "date": "2026-12-03",
+   "close": 24773.02,
+   "chg": 84.01,
+   "chg_pct": 0.0034,
+   "source": "Nasdaq"
+  },
+  "費半 SOX": {
+   "date": "2026-12-03",
+   "close": 10002.29,
+   "chg": 375.49,
+   "chg_pct": 0.039,
+   "source": "Nasdaq"
+  },
+  "台積電 ADR": {
+   "date": "2026-12-03",
+   "close": 376.05,
+   "chg": 5.44,
+   "chg_pct": 0.0147,
+   "source": "Nasdaq"
+  },
+  "美債 10 年(%)": {
+   "date": "2026-12-03",
+   "close": 5.08,
+   "chg": 0.01,
+   "chg_pct": null,
+   "source": "美國財政部"
+  },
+  "恐慌指數 VIX": {
+   "date": "2026-12-03",
+   "close": 18.46,
+   "chg": 0.08,
+   "chg_pct": 0.0044,
+   "source": "CBOE"
+  },
+  "WTI 原油": {
+   "date": "2026-12-01",
+   "close": 86.72,
+   "chg": 3.95,
+   "chg_pct": 0.0477,
+   "source": "EIA 現貨"
+  },
+  "布蘭特原油": {
+   "date": "2026-12-01",
+   "close": 98.28,
+   "chg": -0.85,
+   "chg_pct": -0.0086,
+   "source": "EIA 現貨"
+  },
+  "台指期夜盤": {
+   "date": "2026-12-04",
+   "contract": "202612",
+   "close": 42261.0,
+   "chg": 239.0,
+   "chg_pct": 0.57,
+   "volume": 54399.0,
+   "source": "期交所"
+  }
+ },
+ "macro": {
+  "非農 NFP": {
+   "month": "2026-10",
+   "level_k": 159293.0,
+   "chg_k": 165.0,
+   "prev_chg_k": 60.0,
+   "source": "BLS"
+  }
+ },
+ "status": {
+  "小非農 ADP": "FRED（ADP） 失敗：HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=40)"
+ }
+}
