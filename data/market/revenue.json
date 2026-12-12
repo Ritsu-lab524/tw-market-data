@@ -1,0 +1,64 @@
+{
+ "generated_at": "2026-12-12T14:31+08:00",
+ "month": "2026-11",
+ "source": "https://mopsov.twse.com.tw/nas/t21/sii/t21sc03_115_11_0.html",
+ "status": "已公布 7/7",
+ "items": {
+  "2454": {
+   "name": "聯發科",
+   "revenue": 71505078.0,
+   "prev_month": 55025656.0,
+   "last_year": 46895680.0,
+   "mom_pct": 29.94,
+   "yoy_pct": 52.47
+  },
+  "3711": {
+   "name": "日月光",
+   "revenue": 95029729.0,
+   "prev_month": 88615136.0,
+   "last_year": 58819584.0,
+   "mom_pct": 7.23,
+   "yoy_pct": 61.56
+  },
+  "6239": {
+   "name": "力成",
+   "revenue": 9197987.0,
+   "prev_month": 8726838.0,
+   "last_year": 7140037.0,
+   "mom_pct": 5.39,
+   "yoy_pct": 28.82
+  },
+  "2301": {
+   "name": "光寶科",
+   "revenue": 22004825.0,
+   "prev_month": 20071126.0,
+   "last_year": 14246280.0,
+   "mom_pct": 9.63,
+   "yoy_pct": 54.46
+  },
+  "6442": {
+   "name": "光聖",
+   "revenue": 1626628.0,
+   "prev_month": 1837262.0,
+   "last_year": 809742.0,
+   "mom_pct": -11.46,
+   "yoy_pct": 100.88
+  },
+  "2308": {
+   "name": "台達電",
+   "revenue": 71958955.0,
+   "prev_month": 74666163.0,
+   "last_year": 50543404.0,
+   "mom_pct": -3.62,
+   "yoy_pct": 42.37
+  },
+  "2327": {
+   "name": "國巨",
+   "revenue": 18030797.0,
+   "prev_month": 17597421.0,
+   "last_year": 12264829.0,
+   "mom_pct": 2.46,
+   "yoy_pct": 47.01
+  }
+ }
+}
