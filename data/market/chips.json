@@ -1,0 +1,1268 @@
+{
+ "generated_at": "2026-12-19T02:05:26+08:00",
+ "t86_latest": "2026-12-18",
+ "margin_latest": "2026-12-18",
+ "coverage": {
+  "t86_days": 60,
+  "margin_days": 60,
+  "first": "2026-09-21"
+ },
+ "gaps": {
+  "t86": [],
+  "margin": []
+ },
+ "items": [
+  {
+   "code": "6442",
+   "group": "動能個股",
+   "etf": false,
+   "name": "光聖",
+   "inst_date": "2026-12-18",
+   "inst": {
+    "days": 60,
+    "d1": {
+     "foreign": 44,
+     "trust": -316,
+     "dealer": -18,
+     "total": -290
+    },
+    "d5": {
+     "foreign": 354,
+     "trust": -451,
+     "dealer": -55,
+     "total": -152
+    },
+    "d10": {
+     "foreign": 845,
+     "trust": -895,
+     "dealer": -121,
+     "total": -171
+    },
+    "d20": {
+     "foreign": 639,
+     "trust": -295,
+     "dealer": -91,
+     "total": 253
+    },
+    "foreign_streak": 1,
+    "trust_streak": -1,
+    "streak_capped": false
+   },
+   "margin": {
+    "date": "2026-12-18",
+    "margin_bal": 2921.0,
+    "margin_chg": -65.0,
+    "margin_chg_5d": -185.0,
+    "margin_chg_5d_pct": -5.96,
+    "margin_chg_20d_pct": -8.97,
+    "short_bal": 17.0,
+    "short_margin_ratio_pct": 0.58,
+    "sbl_bal": 3259.0,
+    "sbl_sell": 22.0,
+    "sbl_chg_5d_pct": 1.37,
+    "sbl_chg_20d_pct": -0.73
+   },
+   "washout": {
+    "high_date": "2026-10-07",
+    "high_close": 1815.0,
+    "close": 942.0,
+    "price_dd_pct": -48.1,
+    "margin_base_date": "2026-10-07",
+    "margin_base": 4396.0,
+    "margin_now": 2921.0,
+    "margin_chg_pct": -33.55,
+    "washout_ratio": 0.7,
+    "washout_label": "部分去化（融資減幅為跌幅的 0.5～1 倍）"
+   },
+   "ft_5d_pct_of_volume": -0.88
+  },
+  {
+   "code": "2454",
+   "group": "動能個股",
+   "etf": false,
+   "name": "聯發科",
+   "inst_date": "2026-12-18",
+   "inst": {
+    "days": 60,
+    "d1": {
+     "foreign": 1883,
+     "trust": -742,
+     "dealer": 32,
+     "total": 1173
+    },
+    "d5": {
+     "foreign": 4023,
+     "trust": -2522,
+     "dealer": 968,
+     "total": 2469
+    },
+    "d10": {
+     "foreign": 2768,
+     "trust": -3734,
+     "dealer": 934,
+     "total": -32
+    },
+    "d20": {
+     "foreign": -2167,
+     "trust": -587,
+     "dealer": 766,
+     "total": -1988
+    },
+    "foreign_streak": 3,
+    "trust_streak": -2,
+    "streak_capped": false
+   },
+   "margin": {
+    "date": "2026-12-18",
+    "margin_bal": 10873.0,
+    "margin_chg": -237.0,
+    "margin_chg_5d": -205.0,
+    "margin_chg_5d_pct": -1.85,
+    "margin_chg_20d_pct": 2.47,
+    "short_bal": 27.0,
+    "short_margin_ratio_pct": 0.25,
+    "sbl_bal": 8998.0,
+    "sbl_sell": 129.0,
+    "sbl_chg_5d_pct": 4.28,
+    "sbl_chg_20d_pct": 12.46
+   },
+   "washout": {
+    "high_date": "2026-09-24",
+    "high_close": 5285.0,
+    "close": 3630.0,
+    "price_dd_pct": -31.32,
+    "margin_base_date": "2026-09-24",
+    "margin_base": 10770.0,
+    "margin_now": 10873.0,
+    "margin_chg_pct": 0.96,
+    "washout_ratio": -0.03,
+    "washout_label": "融資反增"
+   },
+   "ft_5d_pct_of_volume": 2.92
+  },
+  {
+   "code": "3481",
+   "group": "動能個股",
+   "etf": false,
+   "name": "群創",
+   "inst_date": "2026-12-18",
+   "inst": {
+    "days": 60,
+    "d1": {
+     "foreign": 2874,
+     "trust": -85,
+     "dealer": 1415,
+     "total": 4204
+    },
+    "d5": {
+     "foreign": 15903,
+     "trust": -83,
+     "dealer": 4556,
+     "total": 20377
+    },
+    "d10": {
+     "foreign": 14675,
+     "trust": -372,
+     "dealer": -1987,
+     "total": 12316
+    },
+    "d20": {
+     "foreign": 22099,
+     "trust": 5668,
+     "dealer": 7177,
+     "total": 34945
+    },
+    "foreign_streak": 1,
+    "trust_streak": -1,
+    "streak_capped": false
+   },
+   "margin": {
+    "date": "2026-12-18",
+    "margin_bal": 216411.0,
+    "margin_chg": -2106.0,
+    "margin_chg_5d": -1841.0,
+    "margin_chg_5d_pct": -0.84,
+    "margin_chg_20d_pct": -3.21,
+    "short_bal": 1418.0,
+    "short_margin_ratio_pct": 0.66,
+    "sbl_bal": 784401.0,
+    "sbl_sell": 1244.0,
+    "sbl_chg_5d_pct": -0.22,
+    "sbl_chg_20d_pct": -0.76
+   },
+   "washout": {
+    "high_date": "2026-09-30",
+    "high_close": 54.7,
+    "close": 31.15,
+    "price_dd_pct": -43.05,
+    "margin_base_date": "2026-09-30",
+    "margin_base": 335614.0,
+    "margin_now": 216411.0,
+    "margin_chg_pct": -35.52,
+    "washout_ratio": 0.82,
+    "washout_label": "部分去化（融資減幅為跌幅的 0.5～1 倍）"
+   },
+   "ft_5d_pct_of_volume": 3.29
+  },
+  {
+   "code": "6239",
+   "group": "動能個股",
+   "etf": false,
+   "name": "力成",
+   "inst_date": "2026-12-18",
+   "inst": {
+    "days": 60,
+    "d1": {
+     "foreign": 892,
+     "trust": -235,
+     "dealer": -57,
+     "total": 600
+    },
+    "d5": {
+     "foreign": 1378,
+     "trust": -438,
+     "dealer": -221,
+     "total": 719
+    },
+    "d10": {
+     "foreign": 7429,
+     "trust": -2023,
+     "dealer": -101,
+     "total": 5305
+    },
+    "d20": {
+     "foreign": 12240,
+     "trust": -3287,
+     "dealer": 523,
+     "total": 9475
+    },
+    "foreign_streak": 3,
+    "trust_streak": -3,
+    "streak_capped": false
+   },
+   "margin": {
+    "date": "2026-12-18",
+    "margin_bal": 14389.0,
+    "margin_chg": -19.0,
+    "margin_chg_5d": -218.0,
+    "margin_chg_5d_pct": -1.49,
+    "margin_chg_20d_pct": -5.08,
+    "short_bal": 37.0,
+    "short_margin_ratio_pct": 0.26,
+    "sbl_bal": 7317.0,
+    "sbl_sell": 56.0,
+    "sbl_chg_5d_pct": 0.05,
+    "sbl_chg_20d_pct": 0.05
+   },
+   "washout": {
+    "high_date": "2026-10-06",
+    "high_close": 310.5,
+    "close": 192.5,
+    "price_dd_pct": -38.0,
+    "margin_base_date": "2026-10-06",
+    "margin_base": 23107.0,
+    "margin_now": 14389.0,
+    "margin_chg_pct": -37.73,
+    "washout_ratio": 0.99,
+    "washout_label": "部分去化（融資減幅為跌幅的 0.5～1 倍）"
+   },
+   "ft_5d_pct_of_volume": 3.53
+  },
+  {
+   "code": "00981A",
+   "group": "動能ETF",
+   "etf": true,
+   "name": "主動統一台股增長",
+   "inst_date": "2026-12-18",
+   "inst": {
+    "days": 60,
+    "d1": {
+     "foreign": 8993,
+     "trust": -44,
+     "dealer": 4158,
+     "total": 13108
+    },
+    "d5": {
+     "foreign": -86110,
+     "trust": -44,
+     "dealer": 49093,
+     "total": -37061
+    },
+    "d10": {
+     "foreign": -337594,
+     "trust": -2368,
+     "dealer": 115934,
+     "total": -224029
+    },
+    "d20": {
+     "foreign": 545210,
+     "trust": -1144,
+     "dealer": -893965,
+     "total": -349899
+    },
+    "foreign_streak": 1,
+    "trust_streak": -1,
+    "streak_capped": false
+   },
+   "margin": {
+    "date": "2026-12-18",
+    "margin_bal": 255637.0,
+    "margin_chg": -23217.0,
+    "margin_chg_5d": 31622.0,
+    "margin_chg_5d_pct": 14.12,
+    "margin_chg_20d_pct": 16.87,
+    "short_bal": 818.0,
+    "short_margin_ratio_pct": 0.32,
+    "sbl_bal": 173432.0,
+    "sbl_sell": 1903.0,
+    "sbl_chg_5d_pct": -5.08,
+    "sbl_chg_20d_pct": -31.8
+   },
+   "washout": {
+    "high_date": "2026-10-05",
+    "high_close": 32.65,
+    "close": 20.75,
+    "price_dd_pct": -36.45,
+    "margin_base_date": "2026-10-05",
+    "margin_base": 174654.0,
+    "margin_now": 255637.0,
+    "margin_chg_pct": 46.37,
+    "washout_ratio": -1.27,
+    "washout_label": "融資反增"
+   },
+   "ft_5d_pct_of_volume": -5.89
+  },
+  {
+   "code": "009828",
+   "group": "動能ETF",
+   "etf": true,
+   "name": "中信台日韓PCB",
+   "inst_date": "2026-12-18",
+   "inst": {
+    "days": 60,
+    "d1": {
+     "foreign": 1396,
+     "trust": 0,
+     "dealer": 4753,
+     "total": 6149
+    },
+    "d5": {
+     "foreign": 36312,
+     "trust": 0,
+     "dealer": -26256,
+     "total": 10057
+    },
+    "d10": {
+     "foreign": -14715,
+     "trust": 0,
+     "dealer": -11477,
+     "total": -26192
+    },
+    "d20": {
+     "foreign": 58146,
+     "trust": 0,
+     "dealer": -198345,
+     "total": -140200
+    },
+    "foreign_streak": 5,
+    "trust_streak": 0,
+    "streak_capped": false
+   },
+   "margin": {
+    "date": "2026-12-18",
+    "margin_bal": 51073.0,
+    "margin_chg": -3198.0,
+    "margin_chg_5d": 1170.0,
+    "margin_chg_5d_pct": 2.34,
+    "margin_chg_20d_pct": 12.29,
+    "short_bal": 804.0,
+    "short_margin_ratio_pct": 1.57,
+    "sbl_bal": 33824.0,
+    "sbl_sell": 1199.0,
+    "sbl_chg_5d_pct": -2.26,
+    "sbl_chg_20d_pct": 38.96
+   },
+   "washout": {
+    "high_date": "2026-10-06",
+    "high_close": 11.32,
+    "close": 6.51,
+    "price_dd_pct": -42.49,
+    "margin_base_date": "2026-10-06",
+    "margin_base": 21585.0,
+    "margin_now": 51073.0,
+    "margin_chg_pct": 136.61,
+    "washout_ratio": -3.22,
+    "washout_label": "融資反增"
+   },
+   "ft_5d_pct_of_volume": 11.6
+  },
+  {
+   "code": "00992A",
+   "group": "動能ETF",
+   "etf": true,
+   "name": "主動群益科技創新",
+   "inst_date": "2026-12-18",
+   "inst": {
+    "days": 60,
+    "d1": {
+     "foreign": -4524,
+     "trust": 0,
+     "dealer": 2684,
+     "total": -1840
+    },
+    "d5": {
+     "foreign": 29510,
+     "trust": 0,
+     "dealer": -54690,
+     "total": -25180
+    },
+    "d10": {
+     "foreign": -22857,
+     "trust": -2500,
+     "dealer": -44122,
+     "total": -69479
+    },
+    "d20": {
+     "foreign": 30651,
+     "trust": -3800,
+     "dealer": -106923,
+     "total": -80072
+    },
+    "foreign_streak": -1,
+    "trust_streak": 0,
+    "streak_capped": false
+   },
+   "margin": {
+    "date": "2026-12-18",
+    "margin_bal": 34047.0,
+    "margin_chg": -880.0,
+    "margin_chg_5d": 3672.0,
+    "margin_chg_5d_pct": 12.09,
+    "margin_chg_20d_pct": 13.55,
+    "short_bal": 480.0,
+    "short_margin_ratio_pct": 1.41,
+    "sbl_bal": 41338.0,
+    "sbl_sell": 221.0,
+    "sbl_chg_5d_pct": 9.3,
+    "sbl_chg_20d_pct": -10.2
+   },
+   "washout": {
+    "high_date": "2026-10-06",
+    "high_close": 20.23,
+    "close": 12.08,
+    "price_dd_pct": -40.29,
+    "margin_base_date": "2026-10-06",
+    "margin_base": 18992.0,
+    "margin_now": 34047.0,
+    "margin_chg_pct": 79.27,
+    "washout_ratio": -1.97,
+    "washout_label": "融資反增"
+   },
+   "ft_5d_pct_of_volume": 8.53
+  },
+  {
+   "code": "00631L",
+   "group": "槓桿ETF",
+   "etf": true,
+   "name": "元大台灣50正2",
+   "inst_date": "2026-12-18",
+   "inst": {
+    "days": 60,
+    "d1": {
+     "foreign": 20447,
+     "trust": 0,
+     "dealer": 106435,
+     "total": 126882
+    },
+    "d5": {
+     "foreign": 22581,
+     "trust": 0,
+     "dealer": -98712,
+     "total": -76131
+    },
+    "d10": {
+     "foreign": -69451,
+     "trust": -499,
+     "dealer": -504017,
+     "total": -573967
+    },
+    "d20": {
+     "foreign": -28620,
+     "trust": -18172,
+     "dealer": -445077,
+     "total": -491869
+    },
+    "foreign_streak": 2,
+    "trust_streak": 0,
+    "streak_capped": false
+   },
+   "margin": {
+    "date": "2026-12-18",
+    "margin_bal": 374115.0,
+    "margin_chg": -20483.0,
+    "margin_chg_5d": -3122.0,
+    "margin_chg_5d_pct": -0.83,
+    "margin_chg_20d_pct": -8.67,
+    "short_bal": 19635.0,
+    "short_margin_ratio_pct": 5.25,
+    "sbl_bal": 302099.0,
+    "sbl_sell": 24254.0,
+    "sbl_chg_5d_pct": -29.59,
+    "sbl_chg_20d_pct": -31.53
+   },
+   "washout": {
+    "high_date": "2026-10-06",
+    "high_close": 41.89,
+    "close": 23.79,
+    "price_dd_pct": -43.21,
+    "margin_base_date": "2026-10-06",
+    "margin_base": 180361.0,
+    "margin_now": 374115.0,
+    "margin_chg_pct": 107.43,
+    "washout_ratio": -2.49,
+    "washout_label": "融資反增"
+   },
+   "ft_5d_pct_of_volume": 0.81
+  },
+  {
+   "code": "00881",
+   "group": "長期ETF",
+   "etf": true,
+   "name": "國泰台灣科技龍頭",
+   "inst_date": "2026-12-18",
+   "inst": {
+    "days": 60,
+    "d1": {
+     "foreign": -1181,
+     "trust": 0,
+     "dealer": 157,
+     "total": -1024
+    },
+    "d5": {
+     "foreign": 6501,
+     "trust": 0,
+     "dealer": 4228,
+     "total": 10729
+    },
+    "d10": {
+     "foreign": -296,
+     "trust": -280,
+     "dealer": -10131,
+     "total": -10707
+    },
+    "d20": {
+     "foreign": 2706,
+     "trust": -280,
+     "dealer": -4062,
+     "total": -1636
+    },
+    "foreign_streak": -1,
+    "trust_streak": 0,
+    "streak_capped": false
+   },
+   "margin": {
+    "date": "2026-12-18",
+    "margin_bal": 3743.0,
+    "margin_chg": -4.0,
+    "margin_chg_5d": -253.0,
+    "margin_chg_5d_pct": -6.33,
+    "margin_chg_20d_pct": -5.17,
+    "short_bal": 11.0,
+    "short_margin_ratio_pct": 0.29,
+    "sbl_bal": 43045.0,
+    "sbl_sell": 83.0,
+    "sbl_chg_5d_pct": -5.64,
+    "sbl_chg_20d_pct": -8.36
+   },
+   "washout": {
+    "high_date": "2026-10-06",
+    "high_close": 54.5,
+    "close": 38.04,
+    "price_dd_pct": -30.2,
+    "margin_base_date": "2026-10-06",
+    "margin_base": 5011.0,
+    "margin_now": 3743.0,
+    "margin_chg_pct": -25.3,
+    "washout_ratio": 0.84,
+    "washout_label": "部分去化（融資減幅為跌幅的 0.5～1 倍）"
+   },
+   "ft_5d_pct_of_volume": 7.2
+  },
+  {
+   "code": "00991A",
+   "group": "長期ETF",
+   "etf": true,
+   "name": "主動復華未來50",
+   "inst_date": "2026-12-18",
+   "inst": {
+    "days": 60,
+    "d1": {
+     "foreign": 5894,
+     "trust": 0,
+     "dealer": 3102,
+     "total": 8996
+    },
+    "d5": {
+     "foreign": -23300,
+     "trust": -500,
+     "dealer": 9670,
+     "total": -14130
+    },
+    "d10": {
+     "foreign": -113357,
+     "trust": -500,
+     "dealer": 82973,
+     "total": -30884
+    },
+    "d20": {
+     "foreign": 423324,
+     "trust": 1625,
+     "dealer": -512436,
+     "total": -87487
+    },
+    "foreign_streak": 1,
+    "trust_streak": 0,
+    "streak_capped": false
+   },
+   "margin": {
+    "date": "2026-12-18",
+    "margin_bal": 53932.0,
+    "margin_chg": -4019.0,
+    "margin_chg_5d": 1316.0,
+    "margin_chg_5d_pct": 2.5,
+    "margin_chg_20d_pct": 25.15,
+    "short_bal": 3040.0,
+    "short_margin_ratio_pct": 5.64,
+    "sbl_bal": 90714.0,
+    "sbl_sell": 977.0,
+    "sbl_chg_5d_pct": 4.29,
+    "sbl_chg_20d_pct": -23.31
+   },
+   "washout": {
+    "high_date": "2026-10-05",
+    "high_close": 19.47,
+    "close": 11.63,
+    "price_dd_pct": -40.27,
+    "margin_base_date": "2026-10-05",
+    "margin_base": 103725.0,
+    "margin_now": 53932.0,
+    "margin_chg_pct": -48.0,
+    "washout_ratio": 1.19,
+    "washout_label": "去化充分（融資減幅 ≥ 跌幅）"
+   },
+   "ft_5d_pct_of_volume": -5.56
+  },
+  {
+   "code": "00995A",
+   "group": "長期ETF",
+   "etf": true,
+   "name": "主動中信台灣卓越",
+   "inst_date": "2026-12-18",
+   "inst": {
+    "days": 60,
+    "d1": {
+     "foreign": -729,
+     "trust": 0,
+     "dealer": 872,
+     "total": 143
+    },
+    "d5": {
+     "foreign": 1898,
+     "trust": 0,
+     "dealer": -1420,
+     "total": 478
+    },
+    "d10": {
+     "foreign": 393,
+     "trust": 0,
+     "dealer": 108,
+     "total": 501
+    },
+    "d20": {
+     "foreign": 1537,
+     "trust": 0,
+     "dealer": -11095,
+     "total": -9558
+    },
+    "foreign_streak": -1,
+    "trust_streak": 0,
+    "streak_capped": false
+   },
+   "margin": {
+    "date": "2026-12-18",
+    "margin_bal": 918.0,
+    "margin_chg": 11.0,
+    "margin_chg_5d": 11.0,
+    "margin_chg_5d_pct": 1.21,
+    "margin_chg_20d_pct": 2.68,
+    "short_bal": 1.0,
+    "short_margin_ratio_pct": 0.11,
+    "sbl_bal": 1467.0,
+    "sbl_sell": 32.0,
+    "sbl_chg_5d_pct": 6.54,
+    "sbl_chg_20d_pct": -15.88
+   },
+   "washout": {
+    "high_date": "2026-10-06",
+    "high_close": 18.88,
+    "close": 11.87,
+    "price_dd_pct": -37.13,
+    "margin_base_date": "2026-10-06",
+    "margin_base": 962.0,
+    "margin_now": 918.0,
+    "margin_chg_pct": -4.57,
+    "washout_ratio": 0.12,
+    "washout_label": "去化不足（融資減幅 < 跌幅一半）"
+   },
+   "ft_5d_pct_of_volume": 14.28
+  },
+  {
+   "code": "00830",
+   "group": "長期ETF",
+   "etf": true,
+   "name": "國泰費城半導體",
+   "inst_date": "2026-12-18",
+   "inst": {
+    "days": 60,
+    "d1": {
+     "foreign": 3096,
+     "trust": 0,
+     "dealer": 2229,
+     "total": 5325
+    },
+    "d5": {
+     "foreign": 10620,
+     "trust": 0,
+     "dealer": 3397,
+     "total": 14016
+    },
+    "d10": {
+     "foreign": 9912,
+     "trust": 0,
+     "dealer": -234,
+     "total": 9678
+    },
+    "d20": {
+     "foreign": 870,
+     "trust": 0,
+     "dealer": -24686,
+     "total": -23816
+    },
+    "foreign_streak": 7,
+    "trust_streak": 0,
+    "streak_capped": false
+   },
+   "margin": {
+    "date": "2026-12-18",
+    "margin_bal": 7213.0,
+    "margin_chg": -165.0,
+    "margin_chg_5d": -625.0,
+    "margin_chg_5d_pct": -7.97,
+    "margin_chg_20d_pct": 16.26,
+    "short_bal": 132.0,
+    "short_margin_ratio_pct": 1.83,
+    "sbl_bal": 18034.0,
+    "sbl_sell": 24.0,
+    "sbl_chg_5d_pct": -0.77,
+    "sbl_chg_20d_pct": 11.68
+   },
+   "washout": {
+    "high_date": "2026-10-05",
+    "high_close": 92.9,
+    "close": 71.85,
+    "price_dd_pct": -22.66,
+    "margin_base_date": "2026-10-05",
+    "margin_base": 7065.0,
+    "margin_now": 7213.0,
+    "margin_chg_pct": 2.09,
+    "washout_ratio": -0.09,
+    "washout_label": "融資反增"
+   },
+   "ft_5d_pct_of_volume": 24.13
+  },
+  {
+   "code": "00894",
+   "group": "長期ETF",
+   "etf": true,
+   "name": "中信小資高價30",
+   "inst_date": "2026-12-18",
+   "inst": {
+    "days": 60,
+    "d1": {
+     "foreign": -258,
+     "trust": 0,
+     "dealer": 88,
+     "total": -170
+    },
+    "d5": {
+     "foreign": 729,
+     "trust": 0,
+     "dealer": -936,
+     "total": -207
+    },
+    "d10": {
+     "foreign": -413,
+     "trust": 0,
+     "dealer": -479,
+     "total": -892
+    },
+    "d20": {
+     "foreign": 987,
+     "trust": 0,
+     "dealer": -1864,
+     "total": -878
+    },
+    "foreign_streak": -1,
+    "trust_streak": 0,
+    "streak_capped": false
+   },
+   "margin": {
+    "date": "2026-12-18",
+    "margin_bal": 482.0,
+    "margin_chg": -2.0,
+    "margin_chg_5d": -15.0,
+    "margin_chg_5d_pct": -3.02,
+    "margin_chg_20d_pct": 1.26,
+    "short_bal": 1.0,
+    "short_margin_ratio_pct": 0.21,
+    "sbl_bal": 2781.0,
+    "sbl_sell": 9.0,
+    "sbl_chg_5d_pct": 0.62,
+    "sbl_chg_20d_pct": -14.03
+   },
+   "washout": {
+    "high_date": "2026-10-05",
+    "high_close": 52.75,
+    "close": 35.58,
+    "price_dd_pct": -32.55,
+    "margin_base_date": "2026-10-05",
+    "margin_base": 343.0,
+    "margin_now": 482.0,
+    "margin_chg_pct": 40.52,
+    "washout_ratio": -1.25,
+    "washout_label": "融資反增"
+   },
+   "ft_5d_pct_of_volume": 13.33
+  },
+  {
+   "code": "2308",
+   "group": "定期定額",
+   "etf": false,
+   "name": "台達電",
+   "inst_date": "2026-12-18",
+   "inst": {
+    "days": 60,
+    "d1": {
+     "foreign": 1633,
+     "trust": 171,
+     "dealer": -11,
+     "total": 1792
+    },
+    "d5": {
+     "foreign": 4393,
+     "trust": -648,
+     "dealer": -1500,
+     "total": 2246
+    },
+    "d10": {
+     "foreign": 4633,
+     "trust": -6637,
+     "dealer": -1495,
+     "total": -3500
+    },
+    "d20": {
+     "foreign": -3003,
+     "trust": -4147,
+     "dealer": -2625,
+     "total": -9775
+    },
+    "foreign_streak": 4,
+    "trust_streak": 3,
+    "streak_capped": false
+   },
+   "margin": {
+    "date": "2026-12-18",
+    "margin_bal": 9008.0,
+    "margin_chg": -328.0,
+    "margin_chg_5d": -265.0,
+    "margin_chg_5d_pct": -2.86,
+    "margin_chg_20d_pct": -7.66,
+    "short_bal": 127.0,
+    "short_margin_ratio_pct": 1.41,
+    "sbl_bal": 10653.0,
+    "sbl_sell": 85.0,
+    "sbl_chg_5d_pct": -1.2,
+    "sbl_chg_20d_pct": -12.56
+   },
+   "washout": {
+    "high_date": "2026-10-06",
+    "high_close": 2050.0,
+    "close": 1050.0,
+    "price_dd_pct": -48.78,
+    "margin_base_date": "2026-10-06",
+    "margin_base": 9829.0,
+    "margin_now": 9008.0,
+    "margin_chg_pct": -8.35,
+    "washout_ratio": 0.17,
+    "washout_label": "去化不足（融資減幅 < 跌幅一半）"
+   },
+   "ft_5d_pct_of_volume": 4.9
+  },
+  {
+   "code": "3711",
+   "group": "定期定額",
+   "etf": false,
+   "name": "日月光投控",
+   "inst_date": "2026-12-18",
+   "inst": {
+    "days": 60,
+    "d1": {
+     "foreign": 2317,
+     "trust": -2748,
+     "dealer": 130,
+     "total": -301
+    },
+    "d5": {
+     "foreign": 4187,
+     "trust": -6228,
+     "dealer": 2155,
+     "total": 114
+    },
+    "d10": {
+     "foreign": -602,
+     "trust": -8122,
+     "dealer": 2497,
+     "total": -6227
+    },
+    "d20": {
+     "foreign": -28283,
+     "trust": 21514,
+     "dealer": 198,
+     "total": -6571
+    },
+    "foreign_streak": 1,
+    "trust_streak": -1,
+    "streak_capped": false
+   },
+   "margin": {
+    "date": "2026-12-18",
+    "margin_bal": 9666.0,
+    "margin_chg": -346.0,
+    "margin_chg_5d": 547.0,
+    "margin_chg_5d_pct": 6.0,
+    "margin_chg_20d_pct": 0.6,
+    "short_bal": 236.0,
+    "short_margin_ratio_pct": 2.44,
+    "sbl_bal": 29417.0,
+    "sbl_sell": 213.0,
+    "sbl_chg_5d_pct": 2.18,
+    "sbl_chg_20d_pct": 10.44
+   },
+   "washout": {
+    "high_date": "2026-10-12",
+    "high_close": 762.0,
+    "close": 526.0,
+    "price_dd_pct": -30.97,
+    "margin_base_date": "2026-10-12",
+    "margin_base": 9166.0,
+    "margin_now": 9666.0,
+    "margin_chg_pct": 5.45,
+    "washout_ratio": -0.18,
+    "washout_label": "融資反增"
+   },
+   "ft_5d_pct_of_volume": -1.86
+  },
+  {
+   "code": "2301",
+   "group": "定期定額",
+   "etf": false,
+   "name": "光寶科",
+   "inst_date": "2026-12-18",
+   "inst": {
+    "days": 60,
+    "d1": {
+     "foreign": -8031,
+     "trust": 7786,
+     "dealer": 42,
+     "total": -203
+    },
+    "d5": {
+     "foreign": -3716,
+     "trust": 8900,
+     "dealer": 867,
+     "total": 6052
+    },
+    "d10": {
+     "foreign": -3382,
+     "trust": 10743,
+     "dealer": 1206,
+     "total": 8568
+    },
+    "d20": {
+     "foreign": -30596,
+     "trust": 43394,
+     "dealer": 2227,
+     "total": 15024
+    },
+    "foreign_streak": -1,
+    "trust_streak": 3,
+    "streak_capped": false
+   },
+   "margin": {
+    "date": "2026-12-18",
+    "margin_bal": 9233.0,
+    "margin_chg": -89.0,
+    "margin_chg_5d": -239.0,
+    "margin_chg_5d_pct": -2.52,
+    "margin_chg_20d_pct": 2.86,
+    "short_bal": 55.0,
+    "short_margin_ratio_pct": 0.6,
+    "sbl_bal": 4436.0,
+    "sbl_sell": 109.0,
+    "sbl_chg_5d_pct": -12.18,
+    "sbl_chg_20d_pct": -37.58
+   },
+   "washout": {
+    "high_date": "2026-10-07",
+    "high_close": 300.0,
+    "close": 211.0,
+    "price_dd_pct": -29.67,
+    "margin_base_date": "2026-10-07",
+    "margin_base": 17984.0,
+    "margin_now": 9233.0,
+    "margin_chg_pct": -48.66,
+    "washout_ratio": 1.64,
+    "washout_label": "去化充分（融資減幅 ≥ 跌幅）"
+   },
+   "ft_5d_pct_of_volume": 7.53
+  },
+  {
+   "code": "6515",
+   "group": "觀察（動能候選）",
+   "etf": false,
+   "name": "穎崴",
+   "inst_date": "2026-12-18",
+   "inst": {
+    "days": 60,
+    "d1": {
+     "foreign": -46,
+     "trust": 11,
+     "dealer": -2,
+     "total": -36
+    },
+    "d5": {
+     "foreign": 198,
+     "trust": -36,
+     "dealer": -2,
+     "total": 159
+    },
+    "d10": {
+     "foreign": 167,
+     "trust": -71,
+     "dealer": -7,
+     "total": 89
+    },
+    "d20": {
+     "foreign": -898,
+     "trust": 926,
+     "dealer": -27,
+     "total": 2
+    },
+    "foreign_streak": -2,
+    "trust_streak": 3,
+    "streak_capped": false
+   },
+   "margin": {
+    "date": "2026-12-18",
+    "margin_bal": 804.0,
+    "margin_chg": -4.0,
+    "margin_chg_5d": -3.0,
+    "margin_chg_5d_pct": -0.37,
+    "margin_chg_20d_pct": 6.63,
+    "short_bal": 12.0,
+    "short_margin_ratio_pct": 1.49,
+    "sbl_bal": 476.0,
+    "sbl_sell": 4.0,
+    "sbl_chg_5d_pct": 0.21,
+    "sbl_chg_20d_pct": -2.86
+   },
+   "washout": {
+    "high_date": "2026-10-05",
+    "high_close": 6205.0,
+    "close": 3105.0,
+    "price_dd_pct": -49.96,
+    "margin_base_date": "2026-10-05",
+    "margin_base": 885.0,
+    "margin_now": 804.0,
+    "margin_chg_pct": -9.15,
+    "washout_ratio": 0.18,
+    "washout_label": "去化不足（融資減幅 < 跌幅一半）"
+   },
+   "ft_5d_pct_of_volume": 5.39
+  },
+  {
+   "code": "2303",
+   "group": "價差候選",
+   "etf": false,
+   "name": "聯電",
+   "inst_date": "2026-12-18",
+   "inst": {
+    "days": 60,
+    "d1": {
+     "foreign": -32041,
+     "trust": 28888,
+     "dealer": -150,
+     "total": -3303
+    },
+    "d5": {
+     "foreign": -9540,
+     "trust": 22149,
+     "dealer": 3153,
+     "total": 15762
+    },
+    "d10": {
+     "foreign": 6879,
+     "trust": 13896,
+     "dealer": 5181,
+     "total": 25956
+    },
+    "d20": {
+     "foreign": -155971,
+     "trust": 118346,
+     "dealer": 2003,
+     "total": -35623
+    },
+    "foreign_streak": -1,
+    "trust_streak": 1,
+    "streak_capped": false
+   },
+   "margin": {
+    "date": "2026-12-18",
+    "margin_bal": 105398.0,
+    "margin_chg": -929.0,
+    "margin_chg_5d": -808.0,
+    "margin_chg_5d_pct": -0.76,
+    "margin_chg_20d_pct": 3.39,
+    "short_bal": 664.0,
+    "short_margin_ratio_pct": 0.63,
+    "sbl_bal": 155543.0,
+    "sbl_sell": 485.0,
+    "sbl_chg_5d_pct": -3.82,
+    "sbl_chg_20d_pct": 2.17
+   },
+   "washout": null
+  },
+  {
+   "code": "2327",
+   "group": "價差候選",
+   "etf": false,
+   "name": "國巨*",
+   "inst_date": "2026-12-18",
+   "inst": {
+    "days": 60,
+    "d1": {
+     "foreign": 2458,
+     "trust": -849,
+     "dealer": -142,
+     "total": 1467
+    },
+    "d5": {
+     "foreign": 9399,
+     "trust": -5406,
+     "dealer": 863,
+     "total": 4855
+    },
+    "d10": {
+     "foreign": 5882,
+     "trust": -6148,
+     "dealer": 517,
+     "total": 251
+    },
+    "d20": {
+     "foreign": 16028,
+     "trust": -17066,
+     "dealer": 1777,
+     "total": 739
+    },
+    "foreign_streak": 1,
+    "trust_streak": -3,
+    "streak_capped": false
+   },
+   "margin": {
+    "date": "2026-12-18",
+    "margin_bal": 32617.0,
+    "margin_chg": -1495.0,
+    "margin_chg_5d": -301.0,
+    "margin_chg_5d_pct": -0.91,
+    "margin_chg_20d_pct": -5.98,
+    "short_bal": 404.0,
+    "short_margin_ratio_pct": 1.24,
+    "sbl_bal": 44161.0,
+    "sbl_sell": 119.0,
+    "sbl_chg_5d_pct": -0.5,
+    "sbl_chg_20d_pct": -26.6
+   },
+   "washout": null
+  },
+  {
+   "code": "2330",
+   "group": "大盤權值",
+   "etf": false,
+   "name": "台積電",
+   "inst_date": "2026-12-18",
+   "inst": {
+    "days": 60,
+    "d1": {
+     "foreign": 6480,
+     "trust": -2789,
+     "dealer": 881,
+     "total": 4573
+    },
+    "d5": {
+     "foreign": -4902,
+     "trust": -3159,
+     "dealer": 7376,
+     "total": -685
+    },
+    "d10": {
+     "foreign": -36071,
+     "trust": -6557,
+     "dealer": 9303,
+     "total": -33326
+    },
+    "d20": {
+     "foreign": -103842,
+     "trust": 2208,
+     "dealer": 13326,
+     "total": -88309
+    },
+    "foreign_streak": 1,
+    "trust_streak": -1,
+    "streak_capped": false
+   },
+   "margin": {
+    "date": "2026-12-18",
+    "margin_bal": 27964.0,
+    "margin_chg": -632.0,
+    "margin_chg_5d": 666.0,
+    "margin_chg_5d_pct": 2.44,
+    "margin_chg_20d_pct": -6.05,
+    "short_bal": 18.0,
+    "short_margin_ratio_pct": 0.06,
+    "sbl_bal": 12664.0,
+    "sbl_sell": 104.0,
+    "sbl_chg_5d_pct": -27.24,
+    "sbl_chg_20d_pct": -47.57
+   },
+   "washout": null
+  }
+ ],
+ "errors": [],
+ "sources": {
+  "T86": "https://www.twse.com.tw/rwd/zh/fund/T86?date=YYYYMMDD&selectType=ALLBUT0999&response=json",
+  "MI_MARGN": "https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?date=YYYYMMDD&selectType=ALL&response=json",
+  "TWT93U": "https://www.twse.com.tw/rwd/zh/marginTrading/TWT93U?date=YYYYMMDD&response=json",
+  "log": "data/market/chips_log.csv（每天每個來源的網址、抓取時間、原始回應 SHA-256）"
+ },
+ "notes": "單位：張。ETF 的法人數字多為造市／申贖避險，不當作看多看空訊號。融資去化比＝融資自股價高點以來的減幅 ÷ 股價跌幅，只是描述，依專案規則不得單獨據此稱洗盤完成，須另有量能、法人與產業佐證。"
+}

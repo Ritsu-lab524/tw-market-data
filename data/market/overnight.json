@@ -1,0 +1,81 @@
+{
+ "generated_at": "2026-12-18T09:26+08:00",
+ "items": {
+  "那斯達克": {
+   "date": "2026-12-15",
+   "close": 23106.43,
+   "chg": -202.32,
+   "chg_pct": -0.0087,
+   "source": "Nasdaq",
+   "note": "本次抓取失敗，沿用前次"
+  },
+  "費半 SOX": {
+   "date": "2026-12-15",
+   "close": 8840.19,
+   "chg": -45.89,
+   "chg_pct": -0.0052,
+   "source": "Nasdaq",
+   "note": "本次抓取失敗，沿用前次"
+  },
+  "台積電 ADR": {
+   "date": "2026-12-15",
+   "close": 317.41,
+   "chg": -5.79,
+   "chg_pct": -0.0179,
+   "source": "Nasdaq",
+   "note": "本次抓取失敗，沿用前次"
+  },
+  "美債 10 年(%)": {
+   "date": "2026-12-17",
+   "close": 4.99,
+   "chg": 0.09,
+   "chg_pct": null,
+   "source": "美國財政部"
+  },
+  "恐慌指數 VIX": {
+   "date": "2026-12-16",
+   "close": 23.77,
+   "chg": -1.63,
+   "chg_pct": -0.0642,
+   "source": "CBOE"
+  },
+  "WTI 原油": {
+   "date": "2026-12-15",
+   "close": 77.73,
+   "chg": -1.46,
+   "chg_pct": -0.0184,
+   "source": "EIA 現貨"
+  },
+  "布蘭特原油": {
+   "date": "2026-12-15",
+   "close": 83.33,
+   "chg": -0.95,
+   "chg_pct": -0.0113,
+   "source": "EIA 現貨"
+  },
+  "台指期夜盤": {
+   "date": "2026-12-18",
+   "contract": "202701",
+   "close": 40075.0,
+   "chg": 1538.0,
+   "chg_pct": 3.99,
+   "volume": 39465.0,
+   "source": "期交所"
+  }
+ },
+ "macro": {
+  "非農 NFP": {
+   "month": "2026-11",
+   "level_k": 159209.0,
+   "chg_k": -6.0,
+   "prev_chg_k": 144.0,
+   "source": "BLS"
+  }
+ },
+ "status": {
+  "那斯達克": "Nasdaq 失敗：HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)；Stooq 失敗：資料不足（0 筆）",
+  "費半 SOX": "Nasdaq 失敗：HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)；Stooq 失敗：資料不足（0 筆）",
+  "台積電 ADR": "Nasdaq 失敗：HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)；Stooq 失敗：資料不足（0 筆）",
+  "小非農 ADP": "FRED（ADP） 失敗：HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=40)"
+ }
+}
