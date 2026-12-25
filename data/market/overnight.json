@@ -1,0 +1,87 @@
+{
+ "generated_at": "2026-12-25T10:29+08:00",
+ "items": {
+  "那斯達克": {
+   "date": "2026-12-15",
+   "close": 23106.43,
+   "chg": -202.32,
+   "chg_pct": -0.0087,
+   "source": "Nasdaq",
+   "note": "本次抓取失敗，沿用前次"
+  },
+  "費半 SOX": {
+   "date": "2026-12-15",
+   "close": 8840.19,
+   "chg": -45.89,
+   "chg_pct": -0.0052,
+   "source": "Nasdaq",
+   "note": "本次抓取失敗，沿用前次"
+  },
+  "台積電 ADR": {
+   "date": "2026-12-15",
+   "close": 317.41,
+   "chg": -5.79,
+   "chg_pct": -0.0179,
+   "source": "Nasdaq",
+   "note": "本次抓取失敗，沿用前次"
+  },
+  "美債 10 年(%)": {
+   "date": "2026-12-24",
+   "close": 5.04,
+   "chg": 0.01,
+   "chg_pct": null,
+   "source": "美國財政部"
+  },
+  "恐慌指數 VIX": {
+   "date": "2026-12-23",
+   "close": 15.68,
+   "chg": -1.67,
+   "chg_pct": -0.0963,
+   "source": "CBOE"
+  },
+  "WTI 原油": {
+   "date": "2026-12-15",
+   "close": 77.73,
+   "chg": -1.46,
+   "chg_pct": -0.0184,
+   "source": "EIA 現貨",
+   "note": "本次抓取失敗，沿用前次"
+  },
+  "布蘭特原油": {
+   "date": "2026-12-15",
+   "close": 83.33,
+   "chg": -0.95,
+   "chg_pct": -0.0113,
+   "source": "EIA 現貨",
+   "note": "本次抓取失敗，沿用前次"
+  },
+  "台指期夜盤": {
+   "date": "2026-12-24",
+   "contract": "202701",
+   "close": 38162.0,
+   "chg": 798.0,
+   "chg_pct": 2.14,
+   "volume": 36025.0,
+   "source": "期交所",
+   "note": "本次抓取失敗，沿用前次"
+  }
+ },
+ "macro": {
+  "非農 NFP": {
+   "month": "2026-11",
+   "level_k": 159209.0,
+   "chg_k": -6.0,
+   "prev_chg_k": 144.0,
+   "source": "BLS"
+  }
+ },
+ "status": {
+  "那斯達克": "Nasdaq 失敗：HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)；Stooq 失敗：資料不足（0 筆）",
+  "費半 SOX": "Nasdaq 失敗：HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)；Stooq 失敗：資料不足（0 筆）",
+  "台積電 ADR": "Nasdaq 失敗：HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)；Stooq 失敗：資料不足（0 筆）",
+  "WTI 原油": "Nasdaq 失敗：HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)；Yahoo（NYMEX 期貨） 失敗：429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/CL=F?r；EIA 現貨 失敗：403 Client Error: Forbidden for url: https://www.eia.gov/dnav/pet/hist_xls/RWTCd.xls；FRED（EIA 現貨） 失敗：HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=40)",
+  "布蘭特原油": "Nasdaq 失敗：HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)；Yahoo（ICE 期貨） 失敗：429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/BZ=F?ran；EIA 現貨 失敗：403 Client Error: Forbidden for url: https://www.eia.gov/dnav/pet/hist_xls/RBRTEd.xls；FRED（EIA 現貨） 失敗：HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=40)",
+  "台指期夜盤": "期交所失敗：403 Client Error: Forbidden for url: https://www.taifex.com.tw/cht/3/futDataDown",
+  "小非農 ADP": "FRED（ADP） 失敗：HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=40)"
+ }
+}
